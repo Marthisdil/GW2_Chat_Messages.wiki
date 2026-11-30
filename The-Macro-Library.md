@@ -30,11 +30,9 @@ library window stops it too.
 To take the tour again, click **Take the tour** on the addon's page in Nexus options. If you
 update from an older version and already have macros, you don't get the welcome.
 
-<!-- screenshot: welcome.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: the welcome on a first run.*
+![The welcome on a first run](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/welcome.png)
 
-<!-- screenshot: tour-step.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: a step of the tour, with Send now and Preview outlined.*
+![A step of the tour, with Send now and Preview outlined](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/tour-step.png)
 
 ## The Examples folder
 
@@ -72,11 +70,9 @@ Examples
   - Otherwise it adds them at once.
   Your other macros are never changed.
 
-<!-- screenshot: examples-replace.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: the "Replace the examples?" prompt.*
+![The "Replace the examples?" prompt](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/examples-replace.png)
 
-<!-- screenshot: starter-library.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: the library on a first run, with the Examples folder open.*
+![The library on a first run, with the Examples folder open](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/starter-library.png)
 
 ## Folders and macros
 
@@ -90,8 +86,7 @@ Examples
   game modes everything in the folder is limited to (see
   [Filters on folders](Filters#filters-on-folders)).
 
-<!-- screenshot: new-folder-modes.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: the New folder name box with "Active in:".*
+![The New folder name box with "Active in:"](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/new-folder-modes.png)
 
 ## Search
 
@@ -127,8 +122,7 @@ macros are active here. It works together with the search text, and the addon re
 Like searching, it turns off dragging and **Move up** / **Move down** while ticked. (See
 [Filters](Filters) for setting where a macro is active.)
 
-<!-- screenshot: search.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: the library while searching, with a highlighted match.*
+![The library while searching, with a highlighted match](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/search.png)
 
 ## Right-click menu
 
@@ -149,8 +143,7 @@ Right-click any item in the tree for:
   [trash bin](#trash-bin). If you turned the trash bin off, this is **Delete...**: it asks first,
   says how many folders and macros are inside, and can't be undone.
 
-<!-- screenshot: tree-context-menu.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: the right-click menu of a folder.*
+![The right-click menu of a folder](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/tree-context-menu.png)
 
 ## Trash bin
 
@@ -172,8 +165,7 @@ The trash bin is never exported, and isn't imported from someone else's `macros.
   deleted folders and macros**. Delete then asks first and removes items for good. Anything
   already in the bin stays there until you empty it.
 
-<!-- screenshot: trash-bin.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: the trash bin opened, with an item selected.*
+![The trash bin opened, with an item selected](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/trash-bin.png)
 
 ## Drag and drop
 
@@ -226,8 +218,7 @@ quick menu, the Settings window and their tooltips. Nexus' own options page isn'
   name is too long for the tree, scroll it sideways.
 - Your choice is saved in `settings.json` and used again next time.
 
-<!-- screenshot: text-size.png (docs/screenshots.md) -->
-> 📷 *Screenshot to come: the library at a large text size, with the Text size dropdown open.*
+![The library at a large text size, with the Text size dropdown open](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/text-size.png)
 
 ## Dimmed macros
 
