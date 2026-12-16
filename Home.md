@@ -6,7 +6,7 @@ chat macros in folders and types them into chat for you.
 > **Early releases:** they're tested in game, but think of them as a beta: please
 > [report](Reporting-a-Problem) anything odd. More screenshots for these pages are coming soon.
 
-![The macro library window](../images/library-window.png)
+![The macro library window](https://raw.githubusercontent.com/Marthisdil/GW2_Chat_Messages/main/docs/images/library-window.png)
 
 ## Pages
 
